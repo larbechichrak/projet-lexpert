@@ -1,0 +1,60 @@
+.carte-kpi {
+  background: var(--surface-1);
+  border-radius: 12px;
+  padding: 0.85rem 1rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 2px 12px rgba(20, 25, 60, 0.05);
+  flex: 1;
+  min-width: 0;
+}
+.carte-kpi-icone {
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  flex-shrink: 0;
+}
+
+.carte-kpi-icone-violet {
+  background: #f0e9fe;
+}
+
+.carte-kpi-icone-vert {
+  background: #e3f9ea;
+}
+
+.carte-kpi-icone-orange {
+  background: #fdf0e2;
+}
+
+.carte-kpi-icone-bleu {
+  background: #e5f0ff;
+}
+
+.carte-kpi-titre {
+  font-size: 11px;
+  color: var(--texte-muted);
+  margin: 0;
+}
+
+.carte-kpi-valeur {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--texte-primaire);
+  margin: 2px 0 0;
+}
+
+@media (max-width: 640px) {
+  .carte-kpi {
+    padding: 0.7rem 0.85rem;
+    min-width: 0;
+  }
+  .carte-kpi-valeur {
+    font-size: 15px;
+  }
+}

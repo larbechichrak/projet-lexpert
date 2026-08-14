@@ -1,0 +1,43 @@
+.tableau {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: 13px;
+}
+
+.tableau th,
+.tableau td {
+  text-align: left;
+  padding: 10px 8px 10px 0;
+}
+
+.tableau thead th {
+  color: var(--texte-muted);
+  font-weight: 400;
+}
+
+.tableau tbody td {
+  color: var(--texte-primaire);
+  border-top: 0.5px solid var(--border);
+}
+
+@media (max-width: 640px) {
+  .tableau {
+    table-layout: auto;
+    font-size: 12px;
+  }
+  .tableau thead {
+    display: none;
+  }
+  .tableau tbody tr {
+    display: block;
+    border-top: 0.5px solid var(--border);
+    padding: 8px 0;
+  }
+  .tableau tbody td {
+    display: flex;
+    justify-content: space-between;
+    border-top: none;
+    padding: 3px 0;
+  }
+}

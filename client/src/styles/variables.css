@@ -1,0 +1,65 @@
+:root {
+  /* Couleurs principales */
+  --couleur-primaire: #534AB7;
+  --couleur-primaire-clair: #EEEDFE;
+  --couleur-primaire-texte: #26215C;
+
+  --couleur-succes: #0F6E56;
+  --couleur-succes-clair: #E1F5EE;
+  --couleur-succes-texte: #085041;
+
+  --couleur-alerte: #D85A30;
+  --couleur-alerte-clair: #FAECE7;
+  --couleur-alerte-texte: #4A1B0C;
+
+  --couleur-warning: #854F0B;
+  --couleur-warning-clair: #FAEEDA;
+  --couleur-warning-texte: #633806;
+
+  --couleur-danger: #A32D2D;
+  --couleur-danger-clair: #FCEBEB;
+  --couleur-danger-texte: #791F1F;
+
+  --couleur-rose: #993556;
+  --couleur-rose-clair: #FBEAF0;
+  --couleur-rose-texte: #4B1528;
+
+  --couleur-bleu: #185FA5;
+  --couleur-bleu-clair: #E6F1FB;
+
+  /* Sidebar */
+  --sidebar-fond: #1a1f2e;
+  --sidebar-texte: #D3D1C7;
+  --sidebar-texte-muted: #B4B2A9;
+  --sidebar-label: #5F5E5A;
+
+  /* Surfaces et fond général */
+  --surface-1: #ffffff;
+  --surface-2: #f4f4f2;
+  --texte-primaire: #1a1a18;
+  --texte-secondaire: #55534d;
+  --texte-muted: #8a8880;
+  --border: #e5e4df;
+  --border-strong: #cfcdc5;
+
+  /* Dimensions */
+  --radius: 8px;
+  --radius-lg: 12px;
+  --sidebar-largeur: 200px;
+  --sidebar-largeur-mobile: 64px;
+
+  /* Typographie */
+  --font-principale: 'Inter', 'Poppins', sans-serif;
+  --sidebar-degrade: linear-gradient(180deg, #6a61d9 0%, #3C3489 100%);
+--ombre-carte: 0 4px 20px rgba(30, 30, 60, 0.06);
+--ombre-carte-hover: 0 8px 30px rgba(30, 30, 60, 0.1);
+--fond-degrade-page: linear-gradient(135deg, #eef2fb 0%, #fdf2f5 50%, #eef9f4 100%);
+--couleur-accent-chaud: linear-gradient(90deg, #ff7a59, #ff5c8a);
+--couleur-lien-edit: #2f7bd6;
+--couleur-lien-delete: #d63f5c;
+--couleur-lien-historique: #b8860b;
+--couleur-violet-vif: #8b5cf6;
+--couleur-bleu-action: #3b82f6;
+--couleur-rouge-action: #ef4444;
+--couleur-vert-actif: #22c55e;
+}

@@ -1,0 +1,406 @@
+.produits-page {
+  padding: 1.5rem 2rem;
+}
+
+.produits-entete {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.produits-titre {
+  font-family: 'Georgia', 'Playfair Display', serif;
+  font-size: 32px;
+  font-weight: 700;
+  font-style: italic;
+  background: linear-gradient(135deg, #2f4bd6, #8b5cf6);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin: 0;
+  letter-spacing: -0.5px;
+}
+
+
+.produits-sous-titre {
+  font-size: 13px;
+  color: var(--texte-muted);
+  margin: 4px 0 0;
+}
+
+.produits-bouton-ajout {
+  background: var(--couleur-violet-vif);
+  border: none;
+  color: #ffffff;
+  padding: 11px 20px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.produits-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 1.5rem;
+}
+
+.produits-stat {
+  background: var(--surface-1);
+  border-radius: 12px;
+  padding: 0.85rem 1rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 2px 12px rgba(20, 25, 60, 0.05);
+}
+
+.produits-stat-icone {
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  flex-shrink: 0;
+}
+
+.produits-stat-icone-violet {
+  background: #f0e9fe;
+}
+
+.produits-stat-icone-vert {
+  background: #e3f9ea;
+}
+
+.produits-stat-icone-orange {
+  background: #fdf0e2;
+}
+
+.produits-stat-icone-bleu {
+  background: #e5f0ff;
+}
+
+.produits-stat-label {
+  font-size: 11px;
+  color: var(--texte-muted);
+  margin: 0;
+}
+
+.produits-stat-valeur {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--texte-primaire);
+  margin: 2px 0 0;
+}
+
+.produits-carte {
+  background: var(--surface-1);
+  border-radius: 16px;
+  padding: 1.25rem 1.5rem;
+  box-shadow: 0 2px 12px rgba(20, 25, 60, 0.05);
+}
+
+.produits-barre-outils {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.produits-recherche {
+  flex: 1;
+  min-width: 200px;
+  border-radius: 10px;
+}
+
+.produits-filtre-bouton {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  padding: 9px 16px;
+  border-radius: 10px;
+  font-size: 12px;
+  color: var(--texte-secondaire);
+  cursor: pointer;
+}
+
+.produits-menu-zone {
+  position: relative;
+}
+
+.produits-menu-deroulant {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  background: var(--surface-1);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(20, 25, 60, 0.12);
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  min-width: 220px;
+  z-index: 20;
+}
+
+.produits-menu-titre {
+  font-size: 11px;
+  color: var(--texte-muted);
+  margin: 6px 4px 2px;
+}
+
+.produits-menu-select {
+  width: 100%;
+  margin-bottom: 4px;
+}
+
+.produits-menu-reinitialiser {
+  margin-top: 6px;
+  background: none;
+  border: none;
+  color: var(--couleur-rouge-action);
+  font-size: 12px;
+  font-weight: 500;
+  text-align: left;
+  padding: 8px 10px;
+  cursor: pointer;
+}
+
+.produits-tableau {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.produits-tableau thead th {
+  text-align: left;
+  color: var(--texte-muted);
+  font-weight: 600;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  padding: 10px 8px;
+  border-bottom: 1px solid var(--border);
+}
+
+.produits-th-triable {
+  cursor: pointer;
+  user-select: none;
+}
+
+.produits-th-triable:hover {
+  color: var(--texte-primaire);
+}
+
+.produits-tableau tbody td {
+  padding: 12px 8px;
+  border-bottom: 1px solid var(--border);
+  color: var(--texte-primaire);
+}
+
+.produits-cellule-nom {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+}
+
+.produits-icone-mini {
+  font-size: 15px;
+}
+
+.produits-statut {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.produits-statut-succes {
+  background: var(--couleur-vert-actif);
+  color: #ffffff;
+}
+
+.produits-statut-warning {
+  background: var(--couleur-warning);
+  color: #ffffff;
+}
+
+.produits-statut-danger {
+  background: var(--couleur-rouge-action);
+  color: #ffffff;
+}
+
+.produits-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.produits-action {
+  border: none;
+  padding: 5px 10px;
+  border-radius: 8px;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.produits-action-bleu {
+  background: #e5f0ff;
+  color: var(--couleur-bleu-action);
+}
+
+.produits-action-violet {
+  background: #f0e9fe;
+  color: var(--couleur-violet-vif);
+}
+
+.produits-action-rouge {
+  background: #fde8e8;
+  color: var(--couleur-rouge-action);
+}
+
+.produits-vide {
+  text-align: center;
+  color: var(--texte-muted);
+  font-size: 13px;
+  padding: 2rem 0;
+}
+
+.produits-pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1.25rem;
+  font-size: 12px;
+  color: var(--texte-muted);
+}
+
+@media (max-width: 900px) {
+  .produits-stats {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .produits-page {
+    padding: 1rem;
+    padding-bottom: 70px;
+  }
+  .produits-stats {
+    grid-template-columns: 1fr;
+  }
+  .produits-actions {
+    flex-wrap: wrap;
+  }
+}
+.produits-modal-fond {
+  position: fixed;
+  inset: 0;
+  background: rgba(20, 25, 60, 0.5);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 50;
+  padding: 1rem;
+}
+
+.produits-modal {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 1.75rem;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 25px 60px rgba(20, 25, 60, 0.3);
+}
+
+.produits-modal-titre {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--texte-primaire);
+  margin: 0 0 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.produits-details-grille {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-bottom: 1.5rem;
+}
+
+.produits-detail-label {
+  font-size: 11px;
+  color: var(--texte-muted);
+  margin: 0 0 3px;
+}
+
+.produits-detail-valeur {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--texte-primaire);
+  margin: 0;
+}
+
+.produits-modal-fermer {
+  width: 100%;
+  background: var(--surface-2);
+  border: none;
+  color: var(--texte-secondaire);
+  padding: 10px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.produits-modal-label {
+  display: block;
+  font-size: 12px;
+  color: var(--texte-secondaire);
+  margin-bottom: 6px;
+}
+
+.produits-modal-input {
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+.produits-modal-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 0.5rem;
+}
+
+.produits-modal-bouton {
+  flex: 1;
+  background: var(--couleur-violet-vif);
+  border: none;
+  color: #ffffff;
+  padding: 11px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.produits-modal-bouton-secondaire {
+  flex: 1;
+  background: var(--surface-2);
+  border: none;
+  color: var(--texte-secondaire);
+  padding: 11px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}

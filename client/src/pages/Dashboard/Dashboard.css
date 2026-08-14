@@ -1,0 +1,128 @@
+.dashboard {
+  padding: 1.25rem 1.5rem;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.25rem;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.dashboard-titre {
+  font-family: 'Georgia', 'Playfair Display', serif;
+  font-size: 30px;
+  font-weight: 700;
+  font-style: italic;
+  background: linear-gradient(135deg, #2f4bd6, #8b5cf6);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin: 0;
+}
+
+.dashboard-date {
+  font-size: 13px;
+  color: var(--texte-muted);
+  margin: 2px 0 0;
+}
+
+.dashboard-kpis {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.dashboard-bas {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 16px;
+}
+
+.dashboard-carte {
+  background: var(--surface-1);
+  border-radius: var(--radius-lg);
+  padding: 1rem 1.25rem;
+  box-shadow: 0 2px 12px rgba(20, 25, 60, 0.05);
+}
+
+.dashboard-carte-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.dashboard-carte-titre {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--texte-primaire);
+  margin: 0 0 10px;
+}
+
+.dashboard-voir-tout {
+  font-size: 12px;
+  color: var(--couleur-primaire);
+  cursor: pointer;
+}
+
+.dashboard-activite {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.dashboard-activite-item {
+  display: flex;
+  gap: 8px;
+}
+
+.dashboard-activite-point {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  margin-top: 6px;
+  flex-shrink: 0;
+}
+
+.dashboard-activite-point-succes {
+  background: var(--couleur-succes);
+}
+
+.dashboard-activite-point-bleu {
+  background: var(--couleur-bleu);
+}
+
+.dashboard-activite-point-ambre {
+  background: var(--couleur-warning);
+}
+
+.dashboard-activite-texte {
+  font-size: 12px;
+  color: var(--texte-secondaire);
+  margin: 0;
+}
+
+.dashboard-activite-temps {
+  color: var(--texte-muted);
+}
+
+@media (max-width: 900px) {
+  .dashboard-bas {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .dashboard {
+    padding: 1rem;
+    padding-bottom: 70px;
+  }
+  .dashboard-kpis {
+    grid-template-columns: 1fr 1fr;
+    display: grid;
+  }
+}

@@ -1,0 +1,32 @@
+.badge {
+  display: inline-block;
+  font-size: 11px;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.badge-succes {
+  background: var(--couleur-succes-clair);
+  color: var(--couleur-succes-texte);
+}
+
+.badge-warning {
+  background: var(--couleur-warning-clair);
+  color: var(--couleur-warning-texte);
+}
+
+.badge-danger {
+  background: var(--couleur-danger-clair);
+  color: var(--couleur-danger-texte);
+}
+
+.badge-rose {
+  background: var(--couleur-rose-clair);
+  color: var(--couleur-rose-texte);
+}
+
+.badge-bleu {
+  background: var(--couleur-bleu-clair);
+  color: var(--couleur-bleu);
+}
